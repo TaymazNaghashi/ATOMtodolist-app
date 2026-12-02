@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>To-do</title>
+<meta name="description" content="Tasks, today's habits and what's coming up - synced with ATOM.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="To-do">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="kit.css?v=18">
+<link rel="stylesheet" href="app.css?v=18">
+</head>
+<body>
+<div class="shell">
+  <main class="main">
+    <header class="top"><div class="bar">
+      <div class="lead"><button class="icon-btn" id="btn-select" aria-label="Select tasks"></button></div>
+      <div class="small" id="small">Today</div>
+      <div class="trail"><button class="icon-btn" id="btn-settings" aria-label="Settings"></button></div>
+    </div></header>
+    <div class="large"><div class="eyebrow" id="eyebrow"></div><h1 class="h1" id="title">Today</h1></div>
+    <div class="wrap"><div id="list"></div></div>
+  </main>
+</div>
+<div class="dock" id="dock"><div class="dock-in">
+  <div class="parse" id="parse" aria-live="polite"></div>
+  <form class="composer c-blue" id="composer" autocomplete="off">
+    <span id="plus"></span>
+    <div class="field-wrap"><div class="mirror" id="mirror" aria-hidden="true"></div>
+      <input id="quick" placeholder="Add a task" aria-label="New task" enterkeyhint="done" spellcheck="false" autocapitalize="sentences"></div>
+  </form>
+</div></div>
+<nav class="tabbar" aria-label="Views"><div class="tabbar-in" id="tabbar"></div></nav>
+<script src="kit.js?v=18"></script>
+<script src="model.js?v=18"></script>
+<script src="docsync.js?v=18"></script>
+<script src="habitsync.js?v=18"></script>
+<script src="hub.js?v=18"></script>
+<script src="widgets.js?v=18"></script>
+<script src="app.js?v=18"></script>
+</body>
+</html>

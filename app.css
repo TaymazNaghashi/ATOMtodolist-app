@@ -1,0 +1,11 @@
+/* To-do: only what the shared kit (kit.css) doesn't already cover */
+#list { padding-bottom: 12px; }
+#list > .list:first-child { margin-top: 14px; }
+.h1.c-blue, .h1.c-violet, .h1.c-amber, .h1.c-teal, .h1.c-red { color: var(--text); }
+.h1[class*="c-"]::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--accent);
+                           margin-right: 10px; vertical-align: 5px; }
+.h1.h1::before { display: none; }
+.h1.c-blue::before, .h1.c-violet::before, .h1.c-amber::before, .h1.c-teal::before, .h1.c-red::before { display: inline-block; }
+button.section-label { color: var(--text-3); }
+@media (hover: hover) and (pointer: fine) { button.section-label:hover { color: var(--text-2); } }
+.main { padding-bottom: calc(var(--tabbar) + var(--tb-safe) + var(--dock, 70px) + 24px); }
